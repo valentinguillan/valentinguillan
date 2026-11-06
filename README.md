@@ -1,16 +1,23 @@
-## Hi there 👋
+![Valentín Guillán · Diseño gráfico](assets/portada.jpg)
 
-<!--
-**valentinguillan/valentinguillan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Valentín Guillán
 
-Here are some ideas to get you started:
+**Diseñador gráfico · Identidad visual, packaging y comunicación digital**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Creo identidades, envases y piezas digitales que comparten un mismo lenguaje visual.
+
+## Diseño para darle forma a tu marca
+
+- **Identidad visual:** logo, color, tipografía y recursos gráficos.
+- **Packaging:** envases y etiquetas que llevan la identidad al producto.
+- **Comunicación digital:** piezas para redes y web alineadas con el resto de la marca.
+
+Estoy en Brasil y hablo español, portugués e inglés. Mi experiencia en hospitalidad también aporta una mirada cercana a las personas y al día a día de los negocios.
+
+## Proyectos
+
+Podés conocer una selección de mi trabajo en el [portfolio](https://valentinguillan.github.io/portfolio/) y en [Behance](https://www.behance.net/valentinguillan).
+
+## Contame tu proyecto
+
+[Escribime](mailto:valentinguillan93@gmail.com) · [LinkedIn](https://www.linkedin.com/in/valentinguillan/) · [Behance](https://www.behance.net/valentinguillan) · [Portfolio](https://valentinguillan.github.io/portfolio/)
