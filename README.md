@@ -18,6 +18,8 @@ Estoy en Brasil y hablo español, portugués e inglés. Mi experiencia en hospit
 
 Podés conocer una selección de mi trabajo en el [portfolio](https://valentinguillan.github.io/portfolio/) y en [Behance](https://www.behance.net/valentinguillan).
 
+**Proyecto destacado:** [La Unión · Continuidad y evolución de una identidad](https://valentinguillan.github.io/portfolio/la-union.html) · [Caso en Behance](https://www.behance.net/gallery/258927841/La-Union-Continuidad-y-evolucion-de-una-identidad)
+
 ## Contame tu proyecto
 
-[Escribime](mailto:valentinguillan93@gmail.com) · [LinkedIn](https://www.linkedin.com/in/valentinguillan/) · [Behance](https://www.behance.net/valentinguillan) · [Portfolio](https://valentinguillan.github.io/portfolio/)
+[Escribime](mailto:valentinguillan93@gmail.com) · [LinkedIn](https://www.linkedin.com/in/valentinguillan/) · [Behance](https://www.behance.net/valentinguillan) · [Portfolio](https://valentinguillan.github.io/portfolio/) · [Instagram](https://www.instagram.com/valentinguillan/)
